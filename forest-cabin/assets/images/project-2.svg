@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Kitchen study in sage and oak">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#E9EADF"/><stop offset="1" stop-color="#D5D7C7"/></linearGradient>
+  </defs>
+  <rect width="1000" height="750" fill="url(#w)"/>
+  <rect y="570" width="1000" height="180" fill="#C6B79F"/>
+  <!-- Upper cabinetry -->
+  <rect x="80" y="110" width="380" height="190" fill="#8C9A88"/>
+  <line x1="270" y1="110" x2="270" y2="300" stroke="#788675" stroke-width="3"/>
+  <rect x="610" y="110" width="310" height="190" fill="#8C9A88"/>
+  <line x1="765" y1="110" x2="765" y2="300" stroke="#788675" stroke-width="3"/>
+  <!-- Window -->
+  <rect x="480" y="150" width="110" height="220" fill="#F8F4EB"/>
+  <line x1="535" y1="150" x2="535" y2="370" stroke="#8C9A88" stroke-width="5"/>
+  <!-- Backsplash & counter -->
+  <rect x="80" y="340" width="840" height="110" fill="#F2ECE1"/>
+  <rect x="60" y="450" width="880" height="28" fill="#E5DDD0"/>
+  <!-- Lower cabinetry -->
+  <rect x="80" y="478" width="840" height="145" fill="#B59B7C"/>
+  <line x1="290" y1="478" x2="290" y2="623" stroke="#9E8467" stroke-width="3"/>
+  <line x1="500" y1="478" x2="500" y2="623" stroke="#9E8467" stroke-width="3"/>
+  <line x1="710" y1="478" x2="710" y2="623" stroke="#9E8467" stroke-width="3"/>
+  <circle cx="270" cy="545" r="5" fill="#4D453C"/>
+  <circle cx="480" cy="545" r="5" fill="#4D453C"/>
+  <circle cx="690" cy="545" r="5" fill="#4D453C"/>
+  <circle cx="880" cy="545" r="5" fill="#4D453C"/>
+  <!-- Fixtures -->
+  <path d="M330 450v-70q0-25 25-25" fill="none" stroke="#5E564C" stroke-width="7"/>
+  <circle cx="510" cy="425" r="22" fill="#D9C4A8"/>
+  <path d="M510 403q-28-42 0-62 28 20 0 62z" fill="#7E9079"/>
+  <rect x="760" y="360" width="90" height="90" rx="6" fill="#C9A88B"/>
+  <!-- Pendants -->
+  <line x1="250" y1="0" x2="250" y2="270" stroke="#4D453C" stroke-width="3"/>
+  <path d="M210 270q40-40 80 0z" fill="#C9A88B"/>
+  <line x1="730" y1="0" x2="730" y2="270" stroke="#4D453C" stroke-width="3"/>
+  <path d="M690 270q40-40 80 0z" fill="#C9A88B"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Studio vignette with arched doorway, textiles and ceramics">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EDE3D4"/><stop offset="1" stop-color="#D3BEA7"/></linearGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#B59475"/><stop offset="1" stop-color="#947256"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#w)"/>
+  <rect y="730" width="800" height="270" fill="url(#f)"/>
+  <!-- Arched doorway -->
+  <path d="M190 730V320a210 210 0 0 1 420 0v410z" fill="#C6AE94"/>
+  <path d="M215 720V322a185 185 0 0 1 370 0v398z" fill="#F6F0E6"/>
+  <path d="M215 720 90 1000h260l165-280z" fill="#FFF9EE" opacity="0.45"/>
+  <!-- Hanging textile -->
+  <line x1="80" y1="0" x2="80" y2="220" stroke="#5A4E43" stroke-width="3"/>
+  <path d="M40 220h80v330H40z" fill="#C9A88B"/>
+  <path d="M55 220v330M80 220v330M105 220v330" stroke="#B08A68" stroke-width="4"/>
+  <!-- Side table with ceramics -->
+  <ellipse cx="570" cy="750" rx="140" ry="24" fill="#7C5E45"/>
+  <rect x="505" y="770" width="16" height="120" fill="#6B4F3A"/>
+  <rect x="620" y="770" width="16" height="120" fill="#6B4F3A"/>
+  <path d="M530 750q-20-70 15-110 35 40 15 110z" fill="#EFE6D9"/>
+  <circle cx="615" cy="700" r="34" fill="#8C9A88"/>
+  <path d="M615 666v-24" stroke="#8C9A88" stroke-width="8"/>
+  <!-- Stool -->
+  <ellipse cx="260" cy="800" rx="85" ry="22" fill="#C9A88B"/>
+  <path d="M210 815l-18 135M310 815l18 135" stroke="#8C6D51" stroke-width="12"/>
+  <ellipse cx="400" cy="900" rx="300" ry="55" fill="#E4D7C5" opacity="0.6"/>
+</svg>

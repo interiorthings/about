@@ -1,6 +1,6 @@
 # Interior Designer Website Templates
 
-Seven ready-to-deploy static websites for an interior designer. **Pure HTML and CSS** (the full root version adds a little vanilla JS) — no frameworks, no build tools, no dependencies. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
+Seventeen ready-to-deploy single-page static websites for an interior designer. **Pure HTML and CSS** (the full root version adds a little vanilla JS) — no frameworks, no build tools, no dependencies. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
 
 ## Choose a template
 
@@ -12,9 +12,19 @@ Seven ready-to-deploy static websites for an interior designer. **Pure HTML and 
 | `editorial-magazine` | Oversized masthead + numbered works list | A magazine-like feel with a short project list |
 | `dark-atelier` | Charcoal & bronze, 3 tall photos | A bold, moody, luxurious impression |
 | `card-brochure` | Single-screen digital business card | Minimal info — photo, name, 3 tags, contact buttons |
+| `sage-terrace` | Sage, cream & terracotta, overlay hero + 2-col gallery | Fresh, botanical calm |
+| `cobalt-studio` | Bold cobalt, ivory & tangerine brutalist grid | Confident, graphic art direction |
+| `blush-salon` | Blush, plum & champagne, arched portrait frame | Refined, romantic, delicate |
+| `forest-cabin` | Deep forest green, oatmeal & copper split banner | Earthy, grounded, tactile |
+| `sunset-poster` | Coral, butter yellow & espresso poster layout | Playful, sunny, editorial |
+| `mono-swiss` | Black, white & electric lime typographic index | Minimal, precise, high-contrast |
+| `lavender-loft` | Lavender, off-white & indigo two-column magazine | Soft, modern, airy |
+| `terracotta-arch` | Rust, sand & olive arch-masked trio | Mediterranean, sculptural, warm |
+| `ocean-linen` | Navy, seafoam & sand coastal bands | Breezy, serene, refined |
+| `golden-noir` | Midnight plum-black & antique gold invitation | Theatrical, opulent, intimate |
 | *(root folder)* | Full portfolio (`index.html` here) | Services, process, testimonials, filterable gallery & contact form |
 
-The six folders are **completely self-contained** — each has its own `index.html`, `styles.css`, `assets/`, `.nojekyll` and `README.md`. All six simple templates have **zero JavaScript**.
+The sixteen folders are **completely self-contained** — each has its own `index.html`, `styles.css`, `assets/`, `.nojekyll` and `README.md`. All sixteen folder templates have **zero JavaScript**.
 
 Preview any of them from the one-page picker at [`templates.html`](templates.html), by opening `<folder>/index.html` in a browser, or by running `python -m http.server 8000` in this folder and visiting `http://localhost:8000/templates.html`.
 
@@ -39,7 +49,7 @@ The `assets/images/*.svg` files are illustrated placeholders so each template lo
 
 ### Contact details
 
-All six simple templates use direct `mailto:`, `tel:` and social links — nothing to configure beyond replacing the sample email, phone number and Instagram/Pinterest URLs.
+All sixteen folder templates use direct `mailto:`, `tel:` and social links — nothing to configure beyond replacing the sample email, phone number and Instagram/Pinterest URLs.
 
 ## Full root version — extra details
 
@@ -68,5 +78,15 @@ If you choose the fuller portfolio at the root of this folder:
 ├── editorial-magazine/
 ├── dark-atelier/
 ├── card-brochure/
+├── sage-terrace/
+├── cobalt-studio/
+├── blush-salon/
+├── forest-cabin/
+├── sunset-poster/
+├── mono-swiss/
+├── lavender-loft/
+├── terracotta-arch/
+├── ocean-linen/
+├── golden-noir/
 └── README.md
 ```

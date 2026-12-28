@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Boutique interior study in stone and bronze">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DED7CC"/><stop offset="1" stop-color="#C0B6A7"/></linearGradient>
+  </defs>
+  <rect width="1000" height="750" fill="url(#w)"/>
+  <rect y="580" width="1000" height="170" fill="#A99E8E"/>
+  <!-- Arched alcoves -->
+  <path d="M100 580V260a110 110 0 0 1 220 0v320z" fill="#C9BFB1"/>
+  <path d="M120 570V262a90 90 0 0 1 180 0v308z" fill="#F0EAE0"/>
+  <path d="M390 580V260a110 110 0 0 1 220 0v320z" fill="#C9BFB1"/>
+  <path d="M410 570V262a90 90 0 0 1 180 0v308z" fill="#F0EAE0"/>
+  <path d="M680 580V260a110 110 0 0 1 220 0v320z" fill="#C9BFB1"/>
+  <path d="M700 570V262a90 90 0 0 1 180 0v308z" fill="#F0EAE0"/>
+  <!-- Display plinths -->
+  <rect x="165" y="430" width="90" height="150" fill="#B4A896"/>
+  <path d="M210 430q-25-55 0-90 25 35 0 90z" fill="#A67B5B"/>
+  <rect x="455" y="400" width="90" height="180" fill="#B4A896"/>
+  <circle cx="500" cy="370" r="30" fill="#8C9A88"/>
+  <rect x="745" y="440" width="90" height="140" fill="#B4A896"/>
+  <rect x="770" y="340" width="40" height="100" rx="6" fill="#C9A88B"/>
+  <!-- Counter -->
+  <rect x="240" y="600" width="520" height="90" rx="6" fill="#8B7E6E"/>
+  <rect x="225" y="590" width="550" height="18" fill="#C9A88B"/>
+  <circle cx="500" cy="645" r="18" fill="#EDE4D7"/>
+</svg>
