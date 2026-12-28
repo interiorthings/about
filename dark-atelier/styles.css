@@ -1,0 +1,40 @@
+/* Dark Atelier — moody charcoal portfolio with bronze accents. */
+:root {
+  --bg: #171614;
+  --surface: #22201d;
+  --text: #ede6db;
+  --muted: #9b9186;
+  --gold: #c4a179;
+  --line: #35322d;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; height: auto; }
+h1, p, figure { margin: 0; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+.wrap { width: min(100% - 3rem, 1120px); margin-inline: auto; }
+
+.hero { min-height: 78vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 5rem 0 4rem; }
+.wordmark { font-size: 0.72rem; letter-spacing: 0.34em; color: var(--gold); margin-bottom: 2.5rem; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: clamp(3rem, 8vw, 6.5rem); line-height: 1.03; letter-spacing: -0.02em; }
+h1 em { font-style: italic; color: var(--gold); }
+.lead { margin-top: 1.75rem; color: var(--muted); font-size: 0.9rem; letter-spacing: 0.04em; }
+.btn { display: inline-block; margin-top: 2.75rem; padding: 0.85rem 2.4rem; border: 1px solid var(--gold); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; transition: background 0.3s ease, color 0.3s ease; }
+.btn:hover { background: var(--gold); color: var(--bg); }
+
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2.5vw, 1.75rem); padding-bottom: clamp(4rem, 9vw, 7rem); }
+.gallery img { aspect-ratio: 4 / 5; object-fit: cover; background: var(--surface); transition: opacity 0.35s ease; }
+figure:hover img { opacity: 0.85; }
+figcaption { padding-top: 0.85rem; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+
+footer { text-align: center; border-top: 1px solid var(--line); padding: 3.5rem 0 4.5rem; }
+.email { font-family: Georgia, serif; font-size: clamp(1.4rem, 3.5vw, 2.3rem); border-bottom: 1px solid var(--gold); padding-bottom: 0.15rem; }
+.email:hover { color: var(--gold); }
+.foot-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem; margin-top: 2rem; font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.foot-links a:hover { color: var(--gold); }
+.small { margin-top: 2.75rem; font-size: 0.7rem; color: #6d665e; }
+
+@media (max-width: 760px) { .gallery { grid-template-columns: 1fr; } .gallery img { aspect-ratio: 4 / 3; } }
