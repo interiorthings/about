@@ -1,6 +1,6 @@
 # Interior Designer Website Templates
 
-Seventeen ready-to-deploy single-page static websites for an interior designer. **Pure HTML and CSS** (the full root version adds a little vanilla JS) — no frameworks, no build tools, no dependencies. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
+Seventeen ready-to-deploy single-page static websites for Interior Things (Pooja Kansara) - interior design, social media marketing and software development. **Pure HTML and CSS** (the full root version adds a little vanilla JS) — no frameworks, no build tools, no dependencies. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
 
 ## Choose a template
 
