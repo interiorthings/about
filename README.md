@@ -35,7 +35,7 @@ Preview any of them from the one-page picker at [`templates.html`](templates.htm
 3. Go to **Settings → Pages → Build and deployment → Source**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
 4. Your site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
 
-To use a custom domain (e.g. `www.elarastudio.com`), add a `CNAME` file containing just the domain name and configure DNS as described in GitHub's [custom domain docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+To use a custom domain (e.g. `www.interiorthings.com`), add a `CNAME` file containing just the domain name and configure DNS as described in GitHub's [custom domain docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
 
 > `.nojekyll` is included in every folder so GitHub Pages serves every file as-is. To host several templates from one repo, copy a chosen folder's contents into `docs/` and set Pages source to `main` / `docs`, or make one repo per template.
 
