@@ -22,16 +22,16 @@ Seventeen ready-to-deploy single-page static websites for Interior Things (Pooja
 | `terracotta-arch` | Rust, sand & olive arch-masked trio | Mediterranean, sculptural, warm |
 | `ocean-linen` | Navy, seafoam & sand coastal bands | Breezy, serene, refined |
 | `golden-noir` | Midnight plum-black & antique gold invitation | Theatrical, opulent, intimate |
-| *(root folder)* | Full portfolio (`index.html` here) | Services, process, testimonials, filterable gallery & contact form |
+| *(root folder)* | Full portfolio (`portfolio.html` here) | Services, process, testimonials, filterable gallery & contact form |
 
-The sixteen folders are **completely self-contained** — each has its own `index.html`, `styles.css`, `assets/`, `.nojekyll` and `README.md`. All sixteen folder templates have **zero JavaScript**.
+The sixteen folders are **completely self-contained** — each has its own `portfolio.html`, `styles.css`, `assets/`, `.nojekyll` and `README.md`. All sixteen folder templates have **zero JavaScript**.
 
-Preview any of them from the one-page picker at [`templates.html`](templates.html), by opening `<folder>/index.html` in a browser, or by running `python -m http.server 8000` in this folder and visiting `http://localhost:8000/templates.html`.
+Preview any of them from the one-page picker at [`template.html`](template.html), by opening `<folder>/index.html` in a browser, or by running `python -m http.server 8000` in this folder and visiting `http://localhost:8000/template.html`.
 
 ## Deploy one template to GitHub Pages
 
 1. Create a new GitHub repository.
-2. Upload **the contents of one folder** (e.g. everything inside `card-brochure/`) to the root of that repository — `index.html` must be at the repo root.
+2. Upload **the contents of one folder** (e.g. everything inside `card-brochure/`) to the root of that repository — `portfolio.html` must be at the repo root.
 3. Go to **Settings → Pages → Build and deployment → Source**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
 4. Your site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
 
@@ -41,37 +41,38 @@ To use a custom domain (e.g. `www.interiorthings.com`), add a `CNAME` file conta
 
 ## Customise a template
 
-Every editable piece of text is marked `<!-- EDIT: ... -->` in that folder's `index.html`. Colours live in the `:root` block at the top of `styles.css`, and placeholder illustrations live in `assets/images/`.
+Every editable piece of text is marked `<!-- EDIT: ... -->` in that folder's `portfolio.html`. Colours live in the `:root` block at the top of `styles.css`, and placeholder illustrations live in `assets/images/`.
 
 ### Replace the placeholder images
 
-The `assets/images/*.svg` files are illustrated placeholders so each template looks complete out of the box. To use real photos: put them in that folder's `assets/images/`, then update the `src` (and `alt` text for accessibility) in `index.html`. Use `.jpg` or `.webp` for fast loading and keep similar aspect ratios to the placeholders.
+The `assets/images/*.svg` files are illustrated placeholders so each template looks complete out of the box. To use real photos: put them in that folder's `assets/images/`, then update the `src` (and `alt` text for accessibility) in `portfolio.html`. Use `.jpg` or `.webp` for fast loading and keep similar aspect ratios to the placeholders.
 
 ### Contact details
 
 All sixteen folder templates use direct `mailto:`, `tel:` and social links — nothing to configure beyond replacing the sample email, phone number and Instagram/Pinterest URLs.
 
-## Full root version — extra details
+## Full portfolio — extra details
 
 If you choose the fuller portfolio at the root of this folder:
 
 | What | Where |
 | --- | --- |
-| Browser title, SEO description, social preview | `index.html` `<head>` |
-| Studio name & logo monogram | `index.html` header & footer (`.brand-mark`, `.brand-text`) |
-| Hero, about, services, projects, process, testimonials, contact | `index.html` sections marked `<!-- EDIT: ... -->` |
+| Browser title, SEO description, social preview | `portfolio.html` `<head>` |
+| Studio name & logo monogram | `portfolio.html` header & footer (`.brand-mark`, `.brand-text`) |
+| Hero, about, services, projects, process, testimonials, contact | `portfolio.html` sections marked `<!-- EDIT: ... -->` |
 | Colours & fonts | `styles.css` `:root` variables |
 | Gallery lightbox | `data-title`, `data-meta`, `data-description` on each `.work-card` |
 | Project categories | `data-category` must match the filter buttons (`residential`, `commercial`, `styling`) |
 
-**Contact form on a static site:** by default it opens the visitor's email app with a pre-filled message to `data-recipient`. For direct inbox delivery, create a free [Formspree](https://formspree.io) form and paste your URL into `data-form-endpoint=""` on the `<form>` in `index.html`.
+**Contact form on a static site:** by default it opens the visitor's email app with a pre-filled message to `data-recipient`. For direct inbox delivery, create a free [Formspree](https://formspree.io) form and paste your URL into `data-form-endpoint=""` on the `<form>` in `portfolio.html`.
 
 ## Files
 
 ```
 .
 ├── index.html, styles.css, script.js   # Full portfolio (root)
-├── templates.html                      # One-page picker linking to all 7 templates
+├── index.html                         # Redirects to template.html
+├── template.html                       # One-page template picker
 ├── minimal-grid/                       # Simple variants — each self-contained
 ├── split-screen/
 ├── zen-linen/
