@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template Picker — Elara Studio</title>
+  <meta name="description" content="Preview and open the seven interior designer website templates in this repository.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #24211e;
+      --ink-soft: #5a534b;
+      --muted: #7b7268;
+      --paper: #f7f4ef;
+      --paper-alt: #efe9e0;
+      --sand: #e4d9cb;
+      --accent: #9a7654;
+      --line: #dcd3c7;
+      --white: #fffdfa;
+      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --gutter: clamp(1.25rem, 4vw, 3rem);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, p { margin: 0; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    .skip-link {
+      position: absolute; left: 1rem; top: -4rem; z-index: 100;
+      background: var(--ink); color: var(--white); padding: 0.6rem 1rem;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    .container { width: min(100% - var(--gutter) * 2, 1200px); margin-inline: auto; }
+
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      padding-block: 1.4rem;
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: 0.65rem; }
+    .brand-mark {
+      display: grid; place-items: center;
+      width: 2.3rem; height: 2.3rem;
+      border: 1px solid var(--accent); border-radius: 50%;
+      font-family: var(--font-serif); font-size: 1.25rem; color: var(--accent);
+    }
+    .brand-text { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.18em; }
+    .brand-text small { display: block; font-weight: 400; letter-spacing: 0.24em; color: var(--muted); }
+    .header-link {
+      font-size: 0.74rem; font-weight: 500; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    .header-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .hero { padding-block: clamp(3.5rem, 7vw, 6rem) clamp(2.25rem, 5vw, 3.5rem); }
+    .eyebrow {
+      font-size: 0.72rem; font-weight: 500; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: var(--font-serif); font-weight: 500;
+      font-size: clamp(2.6rem, 5.5vw, 4.75rem); line-height: 1.08;
+      letter-spacing: -0.01em; max-width: 18ch;
+    }
+    .hero-lead { margin-top: 1.25rem; color: var(--ink-soft); max-width: 56ch; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+      gap: clamp(1.25rem, 2.5vw, 2rem);
+      padding-bottom: clamp(4rem, 8vw, 7rem);
+    }
+
+    .card {
+      display: flex; flex-direction: column;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 18px 40px -24px rgba(36, 33, 30, 0.35);
+    }
+
+    /* Mini layout previews */
+    .preview {
+      aspect-ratio: 16 / 10;
+      padding: 6%;
+      background: var(--paper-alt);
+      border-bottom: 1px solid var(--line);
+      display: flex; gap: 4%;
+      font-family: var(--font-sans);
+    }
+    .preview .bar { height: 4%; background: var(--sand); border-radius: 1px; }
+    .preview .block { background: var(--sand); border-radius: 1px; }
+    .preview .accent { background: var(--accent); opacity: 0.55; }
+
+    /* minimal-grid */
+    .p-minimal { flex-direction: column; }
+    .p-minimal .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6%; }
+    .p-minimal .top .bar { width: 24%; }
+    .p-minimal .intro { width: 55%; display: grid; gap: 4%; margin-bottom: 6%; }
+    .p-minimal .intro .bar:first-child { width: 90%; height: 8px; }
+    .p-minimal .intro .bar:last-child { width: 60%; }
+    .p-minimal .photos { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 4%; }
+
+    /* split-screen */
+    .p-split { gap: 0; }
+    .p-split .panel { width: 42%; display: flex; flex-direction: column; justify-content: center; gap: 6%; padding-right: 7%; }
+    .p-split .panel .bar:first-child { width: 85%; height: 9px; }
+    .p-split .panel .bar:nth-child(2) { width: 65%; }
+    .p-split .panel .bar:last-child { width: 40%; }
+    .p-split .stream { flex: 1; display: grid; grid-template-rows: repeat(2, 1fr); gap: 6%; }
+
+    /* zen-linen */
+    .p-zen { flex-direction: column; align-items: center; justify-content: center; gap: 5%; background: var(--white); }
+    .p-zen .col { width: 52%; display: grid; gap: 4%; justify-items: center; }
+    .p-zen .col .bar:first-child { width: 80%; height: 9px; }
+    .p-zen .col .bar:nth-child(2) { width: 95%; }
+    .p-zen .col .bar:last-child { width: 45%; }
+    .p-zen .photos { width: 70%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3%; flex: 0 0 38%; }
+
+    /* editorial-magazine */
+    .p-editorial { flex-direction: column; }
+    .p-editorial .masthead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5%; }
+    .p-editorial .masthead .bar:first-child { width: 68%; height: 13px; }
+    .p-editorial .masthead .bar:last-child { width: 12%; }
+    .p-editorial .rows { flex: 1; display: grid; gap: 4%; }
+    .p-editorial .row { display: flex; align-items: center; gap: 4%; border-top: 1px solid var(--line); padding-top: 3%; }
+    .p-editorial .row .num { width: 6%; height: 3px; background: var(--accent); opacity: 0.55; }
+    .p-editorial .row .title { width: 48%; height: 5px; background: var(--sand); }
+    .p-editorial .row .thumb { width: 22%; height: 100%; background: var(--sand); margin-left: auto; }
+
+    /* dark-atelier */
+    .p-dark { background: #24211e; border-bottom-color: #3a342e; flex-direction: column; }
+    .p-dark .top { display: flex; justify-content: space-between; margin-bottom: 6%; }
+    .p-dark .top .bar { width: 20%; background: #6b5947; }
+    .p-dark .hero-line { width: 60%; height: 10px; background: #9a7654; margin-bottom: 7%; }
+    .p-dark .photos { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4%; }
+    .p-dark .photos .block { background: #463c33; }
+
+    /* card-brochure */
+    .p-card { align-items: center; justify-content: center; background: var(--paper); }
+    .p-card .sheet {
+      width: 66%; height: 88%;
+      background: var(--white); border: 1px solid var(--line);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6%;
+    }
+    .p-card .avatar { width: 18%; aspect-ratio: 1; border-radius: 50%; background: var(--sand); }
+    .p-card .bar:not(.avatar) { width: 55%; }
+    .p-card .tags { display: flex; gap: 4%; width: 72%; justify-content: center; }
+    .p-card .tags .bar { width: 28%; height: 6%; border-radius: 20px; }
+    .p-card .buttons { display: flex; gap: 4%; width: 60%; }
+    .p-card .buttons .bar { width: 48%; height: 12%; background: var(--accent); opacity: 0.65; }
+
+    /* full root portfolio */
+    .p-full { flex-direction: column; }
+    .p-full .nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6%; }
+    .p-full .nav .bar { width: 22%; }
+    .p-full .nav .links { display: flex; gap: 4%; width: 40%; }
+    .p-full .nav .links .bar { width: 20%; }
+    .p-full .hero { flex: 0 0 42%; display: flex; gap: 4%; margin-bottom: 5%; }
+    .p-full .hero .copy { flex: 1; display: grid; align-content: center; gap: 6%; }
+    .p-full .hero .copy .bar:first-child { width: 90%; height: 9px; }
+    .p-full .hero .copy .bar:nth-child(2) { width: 70%; }
+    .p-full .hero .copy .bar:last-child { width: 40%; background: var(--accent); opacity: 0.55; }
+    .p-full .hero .block { flex: 1; }
+    .p-full .thumbs { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3%; }
+
+    .card-body { padding: 1.35rem 1.5rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+    .card-kicker {
+      font-size: 0.68rem; font-weight: 500; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem;
+    }
+    h2 {
+      font-family: var(--font-serif); font-weight: 600;
+      font-size: 1.65rem; line-height: 1.2;
+    }
+    .card p { margin-top: 0.55rem; font-size: 0.9rem; color: var(--ink-soft); }
+    .card .best {
+      margin-top: 0.75rem; padding-top: 0.75rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.85rem; color: var(--muted);
+    }
+    .card .best strong { color: var(--ink); font-weight: 500; }
+    .card .cta {
+      margin-top: auto; padding-top: 1.15rem;
+      font-size: 0.74rem; font-weight: 500; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    .card:hover .cta { text-decoration: underline; text-underline-offset: 4px; }
+
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding-block: 1.75rem;
+      font-size: 0.85rem; color: var(--muted);
+    }
+    .footer-inner { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: space-between; }
+    .site-footer a { color: var(--accent); }
+    .site-footer a:hover { text-decoration: underline; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to templates</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Elara Studio, open full portfolio">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span class="brand-text">ELARA <small>STUDIO</small></span>
+      </a>
+      <a class="header-link" href="README.md">Setup guide</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <p class="eyebrow">Interior Designer Website Templates</p>
+      <h1>Choose a template to open.</h1>
+      <p class="hero-lead">Seven ready-to-deploy static sites — six self-contained variants and the full portfolio at the repository root. Click any card to open it in this browser.</p>
+    </section>
+
+    <section class="grid container" aria-label="Available templates">
+      <a class="card" href="minimal-grid/index.html">
+        <div class="preview p-minimal" aria-hidden="true">
+          <div class="top"><span class="bar"></span><span class="bar"></span></div>
+          <div class="intro"><span class="bar"></span><span class="bar"></span></div>
+          <div class="photos"><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span></div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">01 &middot; Simple variant</span>
+          <h2>Minimal Grid</h2>
+          <p>Swiss minimal: short intro, six-photo grid and email footer. Zero JavaScript.</p>
+          <p class="best"><strong>Best for:</strong> a clean, straightforward portfolio</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+
+      <a class="card" href="split-screen/index.html">
+        <div class="preview p-split" aria-hidden="true">
+          <div class="panel"><span class="bar"></span><span class="bar"></span><span class="bar accent"></span></div>
+          <div class="stream"><span class="block"></span><span class="block"></span></div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">02 &middot; Simple variant</span>
+          <h2>Split Screen</h2>
+          <p>Fixed intro panel alongside a scrolling column of photographs. Zero JavaScript.</p>
+          <p class="best"><strong>Best for:</strong> letting images take centre stage</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+
+      <a class="card" href="zen-linen/index.html">
+        <div class="preview p-zen" aria-hidden="true">
+          <div class="col"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+          <div class="photos"><span class="block"></span><span class="block"></span><span class="block"></span></div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">03 &middot; Simple variant</span>
+          <h2>Zen Linen</h2>
+          <p>Airy centred column with three photos and very little content. Zero JavaScript.</p>
+          <p class="best"><strong>Best for:</strong> a quiet, elegant, low-content site</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+
+      <a class="card" href="editorial-magazine/index.html">
+        <div class="preview p-editorial" aria-hidden="true">
+          <div class="masthead"><span class="bar"></span><span class="bar"></span></div>
+          <div class="rows">
+            <div class="row"><span class="num"></span><span class="title"></span><span class="thumb"></span></div>
+            <div class="row"><span class="num"></span><span class="title"></span><span class="thumb"></span></div>
+            <div class="row"><span class="num"></span><span class="title"></span><span class="thumb"></span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">04 &middot; Simple variant</span>
+          <h2>Editorial Magazine</h2>
+          <p>Oversized masthead and a numbered list of works. Zero JavaScript.</p>
+          <p class="best"><strong>Best for:</strong> a magazine-like feel with a short project list</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+
+      <a class="card" href="dark-atelier/index.html">
+        <div class="preview p-dark" aria-hidden="true">
+          <div class="top"><span class="bar"></span><span class="bar"></span></div>
+          <span class="hero-line"></span>
+          <div class="photos"><span class="block"></span><span class="block"></span><span class="block"></span></div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">05 &middot; Simple variant</span>
+          <h2>Dark Atelier</h2>
+          <p>Charcoal and bronze palette with three tall photographs. Zero JavaScript.</p>
+          <p class="best"><strong>Best for:</strong> a bold, moody, luxurious impression</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+
+      <a class="card" href="card-brochure/index.html">
+        <div class="preview p-card" aria-hidden="true">
+          <div class="sheet">
+            <span class="avatar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <div class="tags"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+            <div class="buttons"><span class="bar"></span><span class="bar"></span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">06 &middot; Simple variant</span>
+          <h2>Card Brochure</h2>
+          <p>Single-screen digital business card with photo, three tags and contact buttons. Zero JavaScript.</p>
+          <p class="best"><strong>Best for:</strong> minimal information</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+
+      <a class="card" href="index.html">
+        <div class="preview p-full" aria-hidden="true">
+          <div class="nav"><span class="bar"></span><div class="links"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div></div>
+          <div class="hero"><div class="copy"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div><span class="block"></span></div>
+          <div class="thumbs"><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span></div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">07 &middot; Root folder</span>
+          <h2>Full Portfolio</h2>
+          <p>Services, process, testimonials, filterable gallery with lightbox and contact form (vanilla JS).</p>
+          <p class="best"><strong>Best for:</strong> a complete studio website</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>One picker for all seven templates. Each folder is self-contained and ready to deploy.</span>
+      <span>See <a href="README.md">README.md</a> for customisation &amp; GitHub Pages setup.</span>
+    </div>
+  </footer>
+</body>
+</html>

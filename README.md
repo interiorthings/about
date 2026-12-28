@@ -16,7 +16,7 @@ Seven ready-to-deploy static websites for an interior designer. **Pure HTML and 
 
 The six folders are **completely self-contained** — each has its own `index.html`, `styles.css`, `assets/`, `.nojekyll` and `README.md`. All six simple templates have **zero JavaScript**.
 
-Preview any of them by opening `<folder>/index.html` in a browser, or run `python -m http.server 8000` in this folder and visit `http://localhost:8000/<folder>/`.
+Preview any of them from the one-page picker at [`templates.html`](templates.html), by opening `<folder>/index.html` in a browser, or by running `python -m http.server 8000` in this folder and visiting `http://localhost:8000/templates.html`.
 
 ## Deploy one template to GitHub Pages
 
@@ -61,6 +61,7 @@ If you choose the fuller portfolio at the root of this folder:
 ```
 .
 ├── index.html, styles.css, script.js   # Full portfolio (root)
+├── templates.html                      # One-page picker linking to all 7 templates
 ├── minimal-grid/                       # Simple variants — each self-contained
 ├── split-screen/
 ├── zen-linen/
