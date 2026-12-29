@@ -1,19 +1,19 @@
 /* Lavender Loft — soft two-column magazine layout with a sticky studio column. Edit colours below. */
 :root {
-  --lavender: #dcd6f2;
-  --off-white: #faf8ff;
-  --indigo: #2a2550;
-  --rose: #c995a8;
-  --muted: #6b6588;
-  --line: #ded8ee;
-  --indigo-line: rgba(42, 37, 80, 0.14);
-  --card-bg: #ffffff;
-  --shadow: rgba(42, 37, 80, 0.08);
-  --shadow-hover: rgba(42, 37, 80, 0.16);
-  --strip-glow: rgba(250, 248, 255, 0.55);
-  --white: #ffffff;
-  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --lavender: #f1dce0;
+  --off-white: #f4f4ee;
+  --indigo: #2e352c;
+  --rose: #cb8692;
+  --muted: #6b7366;
+  --line: #d8dcd0;
+  --indigo-line: rgba(46, 53, 44, 0.14);
+  --card-bg: #fffefa;
+  --shadow: rgba(46, 53, 44, 0.08);
+  --shadow-hover: rgba(46, 53, 44, 0.16);
+  --strip-glow: rgba(244, 244, 238, 0.55);
+  --white: #fffefa;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -22,7 +22,7 @@ body {
   margin: 0;
   background: var(--off-white);
   color: var(--indigo);
-  font-family: var(--sans);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
   line-height: 1.6;
 }
@@ -73,7 +73,7 @@ ul { padding: 0; list-style: none; }
   margin-bottom: 1.4rem;
 }
 .intro h1 {
-  font-family: var(--serif);
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
   font-weight: 500;
   font-size: clamp(3rem, 5.4vw, 4.75rem);
   line-height: 0.98;
@@ -82,7 +82,7 @@ ul { padding: 0; list-style: none; }
 .intro h1 em { font-style: italic; font-weight: 400; color: var(--rose); }
 .designer {
   margin-top: 1.1rem;
-  font-family: var(--serif);
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
   font-style: italic;
   font-size: 1.25rem;
   color: var(--muted);
@@ -159,7 +159,7 @@ ul { padding: 0; list-style: none; }
   text-transform: uppercase;
   color: var(--indigo);
 }
-.gallery-note { font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--muted); }
+.gallery-note { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.05rem; color: var(--muted); }
 
 .cards {
   display: grid;
@@ -195,7 +195,7 @@ figcaption {
   gap: 0.75rem;
   padding: 0.85rem 0.65rem 0.45rem;
 }
-.card-title { font-family: var(--serif); font-size: 1.12rem; font-weight: 500; }
+.card-title { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-size: 1.12rem; font-weight: 500; }
 .card-meta {
   font-size: 0.66rem;
   letter-spacing: 0.14em;
@@ -223,7 +223,7 @@ figcaption {
 }
 .contact-strip .eyebrow { color: var(--indigo); opacity: 0.65; }
 .strip-copy h2 {
-  font-family: var(--serif);
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
   font-weight: 500;
   font-size: clamp(2.4rem, 4.8vw, 4.2rem);
   line-height: 1.04;
@@ -252,7 +252,7 @@ figcaption {
 }
 .cta:hover { background: var(--indigo); border-color: var(--indigo); color: var(--off-white); transform: translateY(-2px); }
 .email {
-  font-family: var(--serif);
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
   font-size: clamp(1.25rem, 2.2vw, 1.6rem);
   border-bottom: 1px solid var(--indigo-line);
   padding-bottom: 0.1rem;
@@ -308,3 +308,6 @@ figcaption {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Interior Things brand logo */
+.brand-logo { display: block; width: 150px; height: auto; }

@@ -1,18 +1,18 @@
 /* Cobalt Studio — editorial/brutalist grid portfolio. Edit colours below. */
 :root {
-  --cobalt: #1d3fd6;
-  --cobalt-deep: #1631a8;
-  --ivory: #fbf9f2;
-  --ivory-alt: #f0ede2;
-  --tangerine: #f26430;
-  --ink: #161616;
-  --ink-muted: #525252;
-  --cobalt-line: rgba(251, 249, 242, 0.42);
-  --cobalt-text: #fbf9f2;
-  --cobalt-subtle: rgba(251, 249, 242, 0.8);
-  --font-display: "Archivo", "Arial Black", Impact, Arial, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
-  --font-body: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --cobalt: #a45c6b;
+  --cobalt-deep: #7c4b57;
+  --ivory: #f4f4ee;
+  --ivory-alt: #e9e9df;
+  --tangerine: #bbccab;
+  --ink: #2e352c;
+  --ink-muted: #6b7366;
+  --cobalt-line: rgba(244, 244, 238, 0.42);
+  --cobalt-text: #f4f4ee;
+  --cobalt-subtle: rgba(244, 244, 238, 0.8);
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-mono: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -21,7 +21,7 @@ body {
   margin: 0;
   background: var(--ivory);
   color: var(--ink);
-  font-family: var(--font-body);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; text-decoration: none; }
@@ -32,7 +32,7 @@ h1, h2, h3, p, figure { margin: 0; }
 
 .page-width, .contact-inner { width: min(100% - 3rem, 1380px); margin-inline: auto; }
 .mono-label {
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -63,13 +63,13 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .masthead > *:last-child { border-right: 0; }
 .wordmark {
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 900;
   font-size: 0.92rem;
   letter-spacing: 0.08em;
 }
 .masthead-meta {
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.7rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -78,7 +78,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .masthead-cta {
   justify-content: flex-end;
   gap: 0.5rem;
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -101,7 +101,7 @@ h1, h2, h3, p, figure { margin: 0; }
   padding: clamp(2rem, 4vw, 3.5rem) clamp(1.25rem, 3vw, 2.5rem) clamp(2rem, 4vw, 3rem) max(1.5rem, calc((100% - 1380px) / 2 + 1.5rem));
 }
 .hero h1 {
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 900;
   font-size: clamp(3.8rem, 11vw, 10.5rem);
   line-height: 0.86;
@@ -125,7 +125,7 @@ h1, h2, h3, p, figure { margin: 0; }
   color: var(--ink-muted);
 }
 .text-link {
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -149,7 +149,7 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .hero-figure figcaption {
   padding-top: 0.85rem;
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.66rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -196,20 +196,20 @@ h1, h2, h3, p, figure { margin: 0; }
   border-top: 1px solid var(--ink);
 }
 .cell-num {
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.7rem;
   font-weight: 600;
   color: var(--tangerine);
 }
 .cell-title {
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 800;
   font-size: clamp(1rem, 1.8vw, 1.4rem);
   letter-spacing: -0.02em;
   text-transform: uppercase;
 }
 .cell-meta {
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.66rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -228,7 +228,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .statement-label {
   padding: clamp(1.5rem, 3vw, 2.5rem);
   border-right: 1px solid var(--ink);
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.72rem;
   line-height: 1.7;
   letter-spacing: 0.12em;
@@ -237,7 +237,7 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .statement-body { padding: clamp(1.75rem, 4vw, 3.5rem); }
 .statement-body h2 {
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 900;
   font-size: clamp(2rem, 4.6vw, 4rem);
   line-height: 0.98;
@@ -270,7 +270,7 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .service:hover { background: var(--ivory-alt); }
 .service-num {
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 900;
   font-size: clamp(3rem, 6vw, 5.5rem);
   line-height: 0.85;
@@ -280,7 +280,7 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .service:hover .service-num { color: var(--cobalt); }
 .service h3 {
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 800;
   font-size: clamp(1.1rem, 1.7vw, 1.4rem);
   letter-spacing: -0.02em;
@@ -309,7 +309,7 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .contact h2 {
   margin: clamp(2.5rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem);
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 900;
   font-size: clamp(3.2rem, 9.5vw, 9rem);
   line-height: 0.88;
@@ -322,7 +322,7 @@ h1, h2, h3, p, figure { margin: 0; }
   padding: 1.1rem 2rem;
   background: var(--tangerine);
   color: var(--ink);
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -348,7 +348,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .contact-block:last-child { border-right: 0; }
 .contact .mono-label { color: var(--cobalt-subtle); }
 .contact-email {
-  font-family: var(--font-display);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-weight: 800;
   font-size: clamp(1.1rem, 2.2vw, 1.85rem);
   letter-spacing: -0.03em;
@@ -360,7 +360,7 @@ h1, h2, h3, p, figure { margin: 0; }
 }
 .contact-email:hover { color: var(--tangerine); }
 .contact-line {
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.85rem;
   letter-spacing: 0.04em;
   align-self: flex-start;
@@ -374,7 +374,7 @@ h1, h2, h3, p, figure { margin: 0; }
   flex-wrap: wrap;
   gap: 1rem;
   padding-top: 1.5rem;
-  font-family: var(--font-mono);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.68rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -429,3 +429,6 @@ h1, h2, h3, p, figure { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Interior Things brand logo */
+.brand-logo { display: block; width: 150px; height: auto; }
