@@ -1,6 +1,6 @@
 # Interior Designer Website Templates
 
-Seventeen ready-to-deploy single-page static websites for Interior Things (Pooja Kansara) - interior design, social media marketing and software development. **Pure HTML and CSS** (the full portfolio adds a little vanilla JS) — no frameworks, no build tools, no dependencies. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
+Eighteen ready-to-deploy single-page static websites for Interior Things (Pooja Kansara) - interior design, social media marketing and software development. **Pure HTML and CSS** (the full portfolio adds a little vanilla JS) — no frameworks, no build tools, no dependencies. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
 
 ## Choose a template
 
@@ -24,9 +24,10 @@ All templates share the Interior Things brand: the `assets/images/logo.png` word
 | `terracotta-arch` | Rose, cream & sage arch-masked trio | Mediterranean, sculptural, warm |
 | `ocean-linen` | Deep sage, light sage & cream coastal bands | Breezy, serene, refined |
 | `golden-noir` | Deep sage-charcoal, rose & cream invitation | Theatrical, opulent, intimate |
+| `creative-club` | Grid-paper storefront, washi-tape offer cards & quote collage | Playful, product-led studio presentation |
 | *(root folder)* | Full portfolio (`portfolio.html` here) | Services, process, testimonials, filterable gallery & contact form |
 
-The sixteen folders are **completely self-contained** — each has its own `index.html`, `styles.css`, `assets/`, `.nojekyll` and `README.md`. All sixteen folder templates have **zero JavaScript**.
+The seventeen folders are **completely self-contained** — each has its own `index.html`, `styles.css`, `assets/`, `.nojekyll` and `README.md`. All seventeen folder templates have **zero JavaScript**.
 
 Preview any of them from the one-page picker at [`template.html`](template.html) (the root `index.html` redirects there), by opening `<folder>/index.html` in a browser, or by running `python -m http.server 8000` in this folder and visiting `http://localhost:8000/template.html`.
 
@@ -62,7 +63,7 @@ The `assets/images/*.svg` files are illustrated placeholders so each template lo
 
 ### Contact details
 
-All sixteen folder templates use direct `mailto:`, `tel:` and social links — nothing to configure beyond replacing the sample email, phone number and Instagram/Pinterest URLs.
+All seventeen folder templates use direct `mailto:`, `tel:` and social links — nothing to configure beyond replacing the sample email, phone number and Instagram/Pinterest URLs.
 
 ## Full root portfolio — extra details
 
@@ -84,7 +85,7 @@ If you choose the fuller portfolio at [`portfolio.html`](portfolio.html):
 ```
 .
 ├── index.html                         # Redirects to template.html
-├── template.html                      # One-page template picker linking to all 17 templates
+├── template.html                      # One-page template picker linking to all 18 templates
 ├── portfolio.html, styles.css, script.js   # Full portfolio (root)
 ├── minimal-grid/                      # Simple variants — each self-contained
 ├── split-screen/
@@ -102,5 +103,6 @@ If you choose the fuller portfolio at [`portfolio.html`](portfolio.html):
 ├── terracotta-arch/
 ├── ocean-linen/
 ├── golden-noir/
+├── creative-club/
 └── README.md
 ```

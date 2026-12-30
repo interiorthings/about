@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Template Picker — Interior Things</title>
-  <meta name="description" content="Preview and open the seventeen Interior Things website templates in this repository.">
+  <meta name="description" content="Preview and open the eighteen Interior Things website templates in this repository.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -297,6 +297,19 @@
     .p-golden .thumbs .block { flex: 1; border: 1px solid var(--pf); background: #434b40; }
     .p-golden .cta { width: 34%; height: 9%; border: 1px solid var(--pf); }
 
+    /* creative-club */
+    .p-club { --pb: #fbfaf7; --pf: #cb8692; --pa: #2e352c; flex-direction: column; padding: 0; gap: 0; }
+    .p-club .top { flex: 0 0 12%; background: var(--pa); display: grid; place-items: center; }
+    .p-club .top .bar { width: 34%; height: 3px; background: var(--pb); }
+    .p-club .head { flex: 0 0 30%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5%; padding-inline: 10%; }
+    .p-club .head .bar { width: 60%; height: 8px; background: var(--pa); }
+    .p-club .head .pill { width: 26%; height: 8%; background: var(--pf); opacity: 0.7; }
+    .p-club .cards { flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 4%; padding: 4% 7%; }
+    .p-club .cards .block { border-radius: 8px; border: 1px solid var(--pl); }
+    .p-club .cards .block:nth-child(2) { background: var(--pf); opacity: 0.75; }
+    .p-club .foot { flex: 0 0 16%; background: var(--pa); display: grid; place-items: center; }
+    .p-club .foot .bar { width: 30%; height: 5px; background: var(--pb); }
+
     .card-body { padding: 1.35rem 1.5rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
     .card-kicker {
       font-size: 0.68rem; font-weight: 500; letter-spacing: 0.18em;
@@ -350,7 +363,7 @@
     <section class="hero container">
       <p class="eyebrow">Interior Things Website Templates</p>
       <h1>Choose a template to open.</h1>
-      <p class="hero-lead">Seventeen ready-to-deploy single-page static sites - sixteen self-contained variants and the full portfolio at the repository root. Branded for Interior Things (Pooja Kansara): interior design, social media marketing and software development. Click any card to open it in this browser.</p>
+      <p class="hero-lead">Eighteen ready-to-deploy single-page static sites - seventeen self-contained variants and the full portfolio at the repository root. Branded for Interior Things (Pooja Kansara): interior design, social media marketing and software development. Click any card to open it in this browser.</p>
     </section>
 
     <section class="grid container" aria-label="Available templates">
@@ -607,6 +620,22 @@
         </div>
       </a>
 
+      <a class="card" href="creative-club/index.html">
+        <div class="preview p-club" aria-hidden="true">
+          <div class="top"><span class="bar"></span></div>
+          <div class="head"><span class="bar"></span><span class="pill"></span></div>
+          <div class="cards"><span class="block"></span><span class="block"></span></div>
+          <div class="foot"><span class="bar"></span></div>
+        </div>
+        <div class="card-body">
+          <span class="card-kicker">17 &middot; Simple variant</span>
+          <h2>Creative Club</h2>
+          <p>Grid-paper storefront with washi-tape offer cards, client quote collage and a dark closing CTA. Zero JavaScript.</p>
+          <p class="best"><strong>Best for:</strong> playful, product-led studio presentation</p>
+          <span class="cta">Open template &#8599;</span>
+        </div>
+      </a>
+
       <a class="card" href="portfolio.html">
         <div class="preview p-full" aria-hidden="true">
           <div class="nav"><span class="bar"></span><div class="links"><span class="bar"></span><span class="bar"></span><span class="bar"></span><span class="bar"></span></div></div>
@@ -614,7 +643,7 @@
           <div class="thumbs"><span class="block"></span><span class="block"></span><span class="block"></span><span class="block"></span></div>
         </div>
         <div class="card-body">
-          <span class="card-kicker">17 &middot; Root folder</span>
+          <span class="card-kicker">18 &middot; Root folder</span>
           <h2>Full Portfolio</h2>
           <p>Services, process, testimonials, filterable gallery with lightbox and contact form (vanilla JS).</p>
           <p class="best"><strong>Best for:</strong> a complete studio website</p>
@@ -626,7 +655,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>One picker for all seventeen templates. Each folder is self-contained and ready to deploy.</span>
+      <span>One picker for all eighteen templates. Each folder is self-contained and ready to deploy.</span>
       <span>See <a href="README.md">README.md</a> for customisation &amp; GitHub Pages setup.</span>
     </div>
   </footer>
