@@ -237,19 +237,6 @@ ul { padding: 0; list-style: none; }
 .mini-grid img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; box-shadow: 0 8px 20px -12px rgba(46,53,44,.45); }
 .mini-grid img:nth-child(2) { transform: translateY(-0.85rem) rotate(3deg); z-index: 2; }
 .mini-grid img:nth-child(3) { transform: translateY(0.5rem) rotate(-3deg); }
-.browser-mock {
-  width: 84%; background: var(--paper-light);
-  border: 1px solid var(--line); border-radius: 10px; padding: 0.55rem;
-  box-shadow: 0 14px 30px -18px rgba(46, 53, 44, 0.4);
-  transform: rotate(2deg);
-}
-.browser-bar { display: flex; gap: 0.25rem; margin-bottom: 0.45rem; }
-.browser-bar i { width: 7px; height: 7px; border-radius: 50%; background: var(--rose); }
-.browser-bar i:nth-child(2) { background: var(--sage-light); }
-.browser-bar i:nth-child(3) { background: var(--sage); }
-.browser-mock img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 5px; }
-.browser-line { display: block; height: 5px; width: 75%; margin: 0.55rem auto 0; border-radius: 99px; background: var(--line); }
-.browser-line.short { width: 45%; margin-top: 0.3rem; background: var(--rose-soft); }
 .polar-mini {
   position: relative; width: 58%; background: var(--white);
   padding: 0.5rem 0.5rem 1.4rem; border-radius: 4px;
