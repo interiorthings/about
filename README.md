@@ -48,4 +48,4 @@ The `assets/images/*.svg` files are illustrated social-media placeholders (feed 
 
 ### Contact details
 
-All booking and enquiry links use direct `mailto:`, `tel:` and social links. Replace the sample email (`hello@socialthings.example`), phone number (`+91 2345 678 901`) and Instagram/Pinterest URLs in `index.html`.
+All booking and enquiry links use direct `mailto:`, `tel:` and social links. Instagram points to `@_social_things`; replace the sample email (`hello@socialthings.example`), phone number (`+91 2345 678 901`) and Pinterest URL in `index.html`.
