@@ -10,7 +10,7 @@ A playful storefront-style layout inspired by Ella Creative Studio: grid-paper b
 .
 ├── index.html      # The entire single-page website
 ├── styles.css      # All styling and :root brand variables
-├── assets/         # favicon.svg and social-media themed SVG illustrations
+├── assets/         # logo.png, favicon.svg and social-media themed SVG illustrations
 ├── .nojekyll       # Tells GitHub Pages to serve every file as-is
 └── README.md
 ```
@@ -29,13 +29,13 @@ To preview locally, run `python -m http.server 8000` in this folder and visit `h
 
 ## Customise
 
-Every editable piece of text is marked `<!-- EDIT: ... -->` in `index.html`. Colours live in the `:root` block at the top of `styles.css`, and illustrations live in `assets/images/`. The **Social Things** wordmark is rendered as styled text via `.brand-wordmark` in `styles.css` — change it in both `<header>` and `<footer>` of `index.html`.
+Every editable piece of text is marked `<!-- EDIT: ... -->` in `index.html`. Colours live in the `:root` block at the top of `styles.css`, and illustrations live in `assets/images/`. The logo image `assets/images/logo.png` is used in both `<header>` and `<footer>`; replace that file to update the wordmark.
 
 ### Brand reference
 
 | Element | Value |
 | --- | --- |
-| Wordmark | Text-based `.brand-wordmark` in Sofia Sans (`Social` in dusty rose, `Things` in ink) |
+| Logo | `assets/images/logo.png` (transparent wordmark) |
 | Cream | `#F4F4EE` (paper), `#FBFAF7` (grid-paper surface) |
 | Dusty rose | `#CB8692` (accent), `#A45C6B` (deep rose for text & buttons), `#F1DCE0` / `#F7EAED` (soft fill) |
 | Sage | `#7B886B`, `#BBCCAB` (light) |
