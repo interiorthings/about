@@ -38,7 +38,7 @@ Every editable piece of text is marked `<!-- EDIT: ... -->` in `index.html`. Col
 | Logo | `assets/images/logo.png` (transparent wordmark) |
 | Cream | `#F4F4EE` (paper), `#FBFAF7` (grid-paper surface) |
 | Dusty rose | `#CB8692` (accent), `#A45C6B` (deep rose for text & buttons), `#F1DCE0` / `#F7EAED` (soft fill) |
-| Sage | `#7B886B`, `#BBCCAB` (light) |
+| Logo sage | `#708060` (logo green), `#B0C898` (light), `#556348` (deep), `#E3EBDC` (soft) — sampled from `logo.png` |
 | Ink | `#2E352C` (dark sage-charcoal), `#6B7366` (muted), `#D8DCD0` (line) |
 | Fonts | Sofia Sans (headings), Montserrat (body) — loaded from Google Fonts |
 

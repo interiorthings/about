@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Social media content studio flat lay with analytics screen, phone feed, camera and planning notes">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F4EE"/><stop offset="1" stop-color="#E3EADC"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F4EE"/><stop offset="1" stop-color="#E3EBDC"/></linearGradient>
     <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#2E352C" stroke-opacity="0.05"/></pattern>
   </defs>
   <rect width="1600" height="1000" fill="url(#bg)"/>
@@ -10,8 +10,8 @@
     <rect x="230" y="180" width="780" height="500" rx="24" fill="#2E352C"/>
     <rect x="255" y="205" width="730" height="450" rx="14" fill="#FFFDFA"/>
     <circle cx="290" cy="235" r="7" fill="#CB8692"/>
-    <circle cx="315" cy="235" r="7" fill="#BBCCAB"/>
-    <circle cx="340" cy="235" r="7" fill="#7B886B"/>
+    <circle cx="315" cy="235" r="7" fill="#B0C898"/>
+    <circle cx="340" cy="235" r="7" fill="#708060"/>
     <rect x="380" y="226" width="180" height="14" rx="7" fill="#D8DCD0"/>
     <!-- Dashboard cards -->
     <rect x="285" y="270" width="200" height="105" rx="12" fill="#F4F4EE"/>
@@ -20,18 +20,18 @@
     <rect x="505" y="270" width="200" height="105" rx="12" fill="#F1DCE0"/>
     <rect x="525" y="292" width="90" height="10" rx="5" fill="#6B7366" opacity="0.5"/>
     <rect x="525" y="316" width="115" height="24" rx="7" fill="#CB8692"/>
-    <rect x="725" y="270" width="230" height="105" rx="12" fill="#E3EADC"/>
+    <rect x="725" y="270" width="230" height="105" rx="12" fill="#E3EBDC"/>
     <rect x="745" y="292" width="90" height="10" rx="5" fill="#6B7366" opacity="0.5"/>
-    <rect x="745" y="316" width="115" height="24" rx="7" fill="#7B886B"/>
+    <rect x="745" y="316" width="115" height="24" rx="7" fill="#708060"/>
     <!-- Chart -->
     <rect x="285" y="395" width="670" height="230" rx="12" fill="#F4F4EE"/>
     <rect x="325" y="540" width="60" height="55" rx="8" fill="#F1DCE0"/>
-    <rect x="415" y="505" width="60" height="90" rx="8" fill="#BBCCAB"/>
+    <rect x="415" y="505" width="60" height="90" rx="8" fill="#B0C898"/>
     <rect x="505" y="520" width="60" height="75" rx="8" fill="#F1DCE0"/>
     <rect x="595" y="470" width="60" height="125" rx="8" fill="#CB8692"/>
-    <rect x="685" y="485" width="60" height="110" rx="8" fill="#BBCCAB"/>
+    <rect x="685" y="485" width="60" height="110" rx="8" fill="#B0C898"/>
     <rect x="775" y="440" width="60" height="155" rx="8" fill="#CB8692"/>
-    <rect x="865" y="425" width="60" height="170" rx="8" fill="#7B886B"/>
+    <rect x="865" y="425" width="60" height="170" rx="8" fill="#708060"/>
     <polyline points="355,520 445,485 535,500 625,450 715,465 805,420 895,405" fill="none" stroke="#2E352C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="230" y="680" width="780" height="22" rx="8" fill="#D8DCD0"/>
   </g>
@@ -43,30 +43,30 @@
     <rect x="1110" y="262" width="105" height="11" rx="5" fill="#2E352C" opacity="0.7"/>
     <rect x="1072" y="305" width="216" height="220" rx="12" fill="#CB8692"/>
     <circle cx="1180" cy="415" r="52" fill="#F4F4EE" opacity="0.9"/>
-    <path d="M1158 416l16 16 30-36" fill="none" stroke="#7B886B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1158 416l16 16 30-36" fill="none" stroke="#708060" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M1088 560c0-12 16-16 24-6 8-10 24-6 24 6 0 14-24 27-24 27s-24-13-24-27z" fill="#CB8692"/>
     <rect x="1150" y="556" width="125" height="10" rx="5" fill="#2E352C" opacity="0.65"/>
     <rect x="1072" y="608" width="216" height="10" rx="5" fill="#D8DCD0"/>
     <rect x="1072" y="632" width="160" height="10" rx="5" fill="#F1DCE0"/>
-    <rect x="1072" y="680" width="216" height="86" rx="12" fill="#BBCCAB"/>
+    <rect x="1072" y="680" width="216" height="86" rx="12" fill="#B0C898"/>
     <circle cx="1130" cy="723" r="20" fill="#F4F4EE"/>
-    <path d="M1120 723l8 8 14-16" fill="none" stroke="#7B886B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1120 723l8 8 14-16" fill="none" stroke="#708060" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="1170" y="708" width="95" height="10" rx="5" fill="#2E352C" opacity="0.65"/>
     <rect x="1170" y="730" width="70" height="8" rx="4" fill="#6B7366" opacity="0.45"/>
   </g>
   <!-- Camera / content creation icon -->
   <g transform="rotate(-8 270 810)">
     <rect x="150" y="730" width="240" height="160" rx="22" fill="#FFFDFA" stroke="#D8DCD0" stroke-width="4"/>
-    <path d="M205 730l18-28h94l18 28" fill="#BBCCAB"/>
+    <path d="M205 730l18-28h94l18 28" fill="#B0C898"/>
     <circle cx="270" cy="810" r="48" fill="#2E352C"/>
     <circle cx="270" cy="810" r="30" fill="#CB8692"/>
     <circle cx="270" cy="810" r="14" fill="#F4F4EE"/>
-    <circle cx="350" cy="760" r="9" fill="#7B886B"/>
+    <circle cx="350" cy="760" r="9" fill="#708060"/>
   </g>
   <!-- Floating social bubbles -->
   <circle cx="1420" cy="210" r="62" fill="#FFFDFA" stroke="#CB8692" stroke-width="4"/>
   <path d="M1394 212c0-12 17-17 26-7 9-10 26-5 26 7 0 16-26 30-26 30s-26-14-26-30z" fill="#CB8692"/>
-  <circle cx="140" cy="180" r="52" fill="#7B886B"/>
+  <circle cx="140" cy="180" r="52" fill="#708060"/>
   <path d="M118 180l16 16 28-32" fill="none" stroke="#F4F4EE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M1450 870l8 24 24 8-24 8-8 24-8-24-24-8 24-8z" fill="#CB8692"/>
   <!-- Sticky note -->

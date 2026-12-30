@@ -10,7 +10,7 @@
   <path d="M152 196q38-42 76 0" fill="#F4F4EE"/>
   <rect x="275" y="120" width="180" height="18" rx="9" fill="#2E352C" opacity="0.8"/>
   <rect x="275" y="152" width="120" height="12" rx="6" fill="#6B7366" opacity="0.45"/>
-  <rect x="275" y="178" width="150" height="11" rx="5" fill="#7B886B" opacity="0.6"/>
+  <rect x="275" y="178" width="150" height="11" rx="5" fill="#708060" opacity="0.6"/>
   <rect x="680" y="128" width="180" height="46" rx="23" fill="#2E352C"/>
   <rect x="715" y="146" width="110" height="10" rx="5" fill="#F4F4EE"/>
   <!-- Stats row -->
@@ -19,29 +19,29 @@
   <rect x="180" y="284" width="95" height="8" rx="4" fill="#6B7366" opacity="0.45"/>
   <rect x="445" y="263" width="70" height="14" rx="7" fill="#CB8692"/>
   <rect x="445" y="284" width="95" height="8" rx="4" fill="#6B7366" opacity="0.45"/>
-  <rect x="710" y="263" width="70" height="14" rx="7" fill="#7B886B"/>
+  <rect x="710" y="263" width="70" height="14" rx="7" fill="#708060"/>
   <rect x="710" y="284" width="95" height="8" rx="4" fill="#6B7366" opacity="0.45"/>
   <!-- 3x3 curated grid -->
   <g>
     <rect x="130" y="335" width="220" height="100" rx="10" fill="#F1DCE0"/>
-    <rect x="365" y="335" width="220" height="100" rx="10" fill="#BBCCAB"/>
+    <rect x="365" y="335" width="220" height="100" rx="10" fill="#B0C898"/>
     <rect x="600" y="335" width="220" height="100" rx="10" fill="#CB8692"/>
-    <rect x="130" y="450" width="220" height="100" rx="10" fill="#E3EADC"/>
+    <rect x="130" y="450" width="220" height="100" rx="10" fill="#E3EBDC"/>
     <rect x="365" y="450" width="220" height="100" rx="10" fill="#F1DCE0"/>
-    <rect x="600" y="450" width="220" height="100" rx="10" fill="#BBCCAB"/>
+    <rect x="600" y="450" width="220" height="100" rx="10" fill="#B0C898"/>
     <rect x="130" y="565" width="220" height="100" rx="10" fill="#CB8692"/>
-    <rect x="365" y="565" width="220" height="100" rx="10" fill="#E3EADC"/>
+    <rect x="365" y="565" width="220" height="100" rx="10" fill="#E3EBDC"/>
     <rect x="600" y="565" width="220" height="100" rx="10" fill="#F1DCE0"/>
   </g>
   <!-- Grid icons -->
   <circle cx="240" cy="385" r="22" fill="#FFFDFA" opacity="0.85"/>
   <path d="M230 386c0-7 9-10 13-4 4-6 13-3 13 4 0 9-13 16-13 16s-13-7-13-16z" fill="#CB8692"/>
   <circle cx="475" cy="385" r="22" fill="#FFFDFA" opacity="0.85"/>
-  <path d="M468 374l18 11-18 11z" fill="#7B886B"/>
+  <path d="M468 374l18 11-18 11z" fill="#708060"/>
   <circle cx="710" cy="385" r="22" fill="#FFFDFA" opacity="0.85"/>
   <rect x="702" y="375" width="16" height="20" rx="3" fill="#2E352C"/>
   <circle cx="240" cy="615" r="22" fill="#FFFDFA" opacity="0.85"/>
-  <path d="M232 616l6 6 12-14" fill="none" stroke="#7B886B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 616l6 6 12-14" fill="none" stroke="#708060" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="710" cy="615" r="22" fill="#FFFDFA" opacity="0.85"/>
   <path d="M710 603l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#CB8692"/>
 </svg>

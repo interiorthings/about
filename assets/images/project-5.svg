@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Monthly social media content calendar with scheduled posts">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7EAED"/><stop offset="1" stop-color="#E3EADC"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7EAED"/><stop offset="1" stop-color="#E3EBDC"/></linearGradient>
   </defs>
   <rect width="1000" height="750" fill="url(#bg)"/>
   <g transform="rotate(-3 500 375)">
@@ -26,17 +26,17 @@
     </g>
     <!-- Scheduled post blocks -->
     <rect x="148" y="222" width="69" height="46" rx="8" fill="#CB8692"/>
-    <rect x="263" y="324" width="69" height="46" rx="8" fill="#BBCCAB"/>
-    <rect x="378" y="222" width="69" height="46" rx="8" fill="#BBCCAB"/>
+    <rect x="263" y="324" width="69" height="46" rx="8" fill="#B0C898"/>
+    <rect x="378" y="222" width="69" height="46" rx="8" fill="#B0C898"/>
     <rect x="493" y="324" width="69" height="46" rx="8" fill="#CB8692"/>
     <rect x="608" y="426" width="69" height="46" rx="8" fill="#F1DCE0"/>
     <rect x="723" y="222" width="69" height="46" rx="8" fill="#CB8692"/>
-    <rect x="148" y="426" width="69" height="46" rx="8" fill="#BBCCAB"/>
+    <rect x="148" y="426" width="69" height="46" rx="8" fill="#B0C898"/>
     <rect x="263" y="528" width="69" height="46" rx="8" fill="#CB8692"/>
     <rect x="378" y="426" width="69" height="46" rx="8" fill="#CB8692"/>
-    <rect x="493" y="528" width="69" height="46" rx="8" fill="#BBCCAB"/>
+    <rect x="493" y="528" width="69" height="46" rx="8" fill="#B0C898"/>
     <rect x="608" y="528" width="69" height="46" rx="8" fill="#CB8692"/>
-    <rect x="723" y="426" width="69" height="46" rx="8" fill="#BBCCAB"/>
+    <rect x="723" y="426" width="69" height="46" rx="8" fill="#B0C898"/>
     <!-- Check marks on done posts -->
     <g fill="none" stroke="#FFFDFA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
       <path d="M172 245l8 8 15-17"/><path d="M287 347l8 8 15-17"/><path d="M402 245l8 8 15-17"/><path d="M172 449l8 8 15-17"/>
