@@ -1,8 +1,8 @@
-# Interior Things — Primary Website (Creative Club)
+# Interior Things — Social Media Marketing Website
 
-Single-page static website for Interior Things (Pooja Kansara) — interior design, social media marketing and software development. **Pure HTML and CSS** — no frameworks, no build tools, no dependencies, no JavaScript. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
+Single-page static website for **Interior Things** (Pooja Kansara), a social media marketing studio offering strategy, content creation, reels, paid ads and community management. **Pure HTML and CSS** — no frameworks, no build tools, no dependencies, no JavaScript. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
 
-A playful storefront-style layout inspired by Ella Creative Studio: grid-paper background, rounded offer cards with washi-tape dots and offset pill buttons, a blush wave into client quotes and stats, a founder signature card, and a dark closing CTA.
+A playful storefront-style layout inspired by Ella Creative Studio: grid-paper background, rounded service cards with washi-tape dots and offset pill buttons, a blush wave into client quotes and stats, a founder signature card, and a dark closing CTA.
 
 ## Files
 
