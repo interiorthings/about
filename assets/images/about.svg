@@ -1,27 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Studio vignette with arched doorway, textiles and ceramics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrated portrait of Pooja Kansara holding a phone">
   <defs>
-    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EDE3D4"/><stop offset="1" stop-color="#D3BEA7"/></linearGradient>
-    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#B59475"/><stop offset="1" stop-color="#947256"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7EAED"/><stop offset="1" stop-color="#E3EADC"/></linearGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#2E352C" opacity="0.06"/></pattern>
   </defs>
-  <rect width="800" height="1000" fill="url(#w)"/>
-  <rect y="730" width="800" height="270" fill="url(#f)"/>
-  <!-- Arched doorway -->
-  <path d="M190 730V320a210 210 0 0 1 420 0v410z" fill="#C6AE94"/>
-  <path d="M215 720V322a185 185 0 0 1 370 0v398z" fill="#F6F0E6"/>
-  <path d="M215 720 90 1000h260l165-280z" fill="#FFF9EE" opacity="0.45"/>
-  <!-- Hanging textile -->
-  <line x1="80" y1="0" x2="80" y2="220" stroke="#5A4E43" stroke-width="3"/>
-  <path d="M40 220h80v330H40z" fill="#C9A88B"/>
-  <path d="M55 220v330M80 220v330M105 220v330" stroke="#B08A68" stroke-width="4"/>
-  <!-- Side table with ceramics -->
-  <ellipse cx="570" cy="750" rx="140" ry="24" fill="#7C5E45"/>
-  <rect x="505" y="770" width="16" height="120" fill="#6B4F3A"/>
-  <rect x="620" y="770" width="16" height="120" fill="#6B4F3A"/>
-  <path d="M530 750q-20-70 15-110 35 40 15 110z" fill="#EFE6D9"/>
-  <circle cx="615" cy="700" r="34" fill="#8C9A88"/>
-  <path d="M615 666v-24" stroke="#8C9A88" stroke-width="8"/>
-  <!-- Stool -->
-  <ellipse cx="260" cy="800" rx="85" ry="22" fill="#C9A88B"/>
-  <path d="M210 815l-18 135M310 815l18 135" stroke="#8C6D51" stroke-width="12"/>
-  <ellipse cx="400" cy="900" rx="300" ry="55" fill="#E4D7C5" opacity="0.6"/>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#dots)"/>
+  <!-- Halo -->
+  <circle cx="400" cy="390" r="260" fill="#F1DCE0" opacity="0.85"/>
+  <!-- Hair back -->
+  <path d="M250 420c0-130 55-215 150-215s150 85 150 215v210c0 45-30 75-75 75H325c-45 0-75-30-75-75z" fill="#2E352C"/>
+  <!-- Shoulders / top -->
+  <path d="M160 1000c0-170 100-265 240-265s240 95 240 265z" fill="#7B886B"/>
+  <path d="M325 745l75 95 75-95" fill="#F4F4EE"/>
+  <!-- Neck -->
+  <rect x="360" y="590" width="80" height="110" rx="30" fill="#D9A98C"/>
+  <!-- Face -->
+  <ellipse cx="400" cy="420" rx="118" ry="145" fill="#E6B99B"/>
+  <!-- Hair front -->
+  <path d="M282 405c0-120 50-195 118-195s118 75 118 195c-20-55-55-90-118-90s-98 35-118 90z" fill="#2E352C"/>
+  <path d="M282 400c-10 80 0 150 25 195-30-30-50-90-45-160z" fill="#2E352C"/>
+  <path d="M518 400c10 80 0 150-25 195 30-30 50-90 45-160z" fill="#2E352C"/>
+  <!-- Features -->
+  <circle cx="355" cy="420" r="9" fill="#2E352C"/>
+  <circle cx="445" cy="420" r="9" fill="#2E352C"/>
+  <path d="M335 388q20-12 40 0" fill="none" stroke="#2E352C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M425 388q20-12 40 0" fill="none" stroke="#2E352C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M368 492q32 28 64 0" fill="none" stroke="#A45C6B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="318" cy="468" r="20" fill="#CB8692" opacity="0.45"/>
+  <circle cx="482" cy="468" r="20" fill="#CB8692" opacity="0.45"/>
+  <!-- Phone in hand -->
+  <g transform="rotate(-8 590 780)">
+    <rect x="545" y="690" width="115" height="195" rx="18" fill="#2E352C"/>
+    <rect x="555" y="705" width="95" height="165" rx="11" fill="#F4F4EE"/>
+    <rect x="565" y="720" width="75" height="85" rx="7" fill="#CB8692"/>
+    <path d="M590 768c0-9 12-12 17-5 5-7 17-4 17 5 0 12-17 22-17 22s-17-10-17-22z" fill="#FFFDFA"/>
+  </g>
+  <!-- Floating social bubbles -->
+  <circle cx="155" cy="235" r="50" fill="#FFFDFA" stroke="#CB8692" stroke-width="4"/>
+  <path d="M135 238c0-9 13-13 19-5 6-8 19-4 19 5 0 12-19 22-19 22s-19-10-19-22z" fill="#CB8692"/>
+  <circle cx="650" cy="300" r="40" fill="#BBCCAB"/>
+  <path d="M632 302l13 13 22-26" fill="none" stroke="#2E352C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M145 640l7 18 18 7-18 7-7 18-7-18-18-7 18-7z" fill="#CB8692"/>
 </svg>

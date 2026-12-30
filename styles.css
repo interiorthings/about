@@ -1,4 +1,4 @@
-/* Interior Things — Creative Club template
+/* Social Things — Creative Club template
    Layout inspired by Ella Creative Studio's playful storefront: grid paper,
    rounded offer cards with washi-tape dots, blush wave, client quote collage,
    founder signature card and a dark closing CTA. Pure CSS, zero JavaScript. */
@@ -71,7 +71,13 @@ ul { padding: 0; list-style: none; }
   display: flex; align-items: center; justify-content: space-between;
   gap: 1.25rem; padding-block: 0.9rem;
 }
-.brand-logo { display: block; width: 138px; height: auto; }
+.brand-wordmark {
+  display: inline-block;
+  font-family: var(--font-serif); font-weight: 600;
+  font-size: 1.75rem; line-height: 1; letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.brand-wordmark em { color: var(--rose-deep); font-style: normal; }
 .site-nav { display: flex; gap: clamp(1rem, 3vw, 2.25rem); margin-left: auto; }
 .site-nav a {
   font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em;
@@ -443,10 +449,11 @@ ul { padding: 0; list-style: none; }
   padding: 2.25rem 0 2.75rem;
 }
 .footer-inner { display: grid; gap: 1.25rem; justify-items: center; text-align: center; }
-.footer-brand .brand-logo {
-  width: 150px; background: var(--paper);
-  padding: 0.3rem 0.55rem; border-radius: 4px;
+.footer-brand .brand-wordmark {
+  color: var(--paper);
+  font-size: 2rem;
 }
+.footer-brand .brand-wordmark em { color: var(--rose); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem 1.25rem; font-size: 0.82rem; }
 .footer-links a:hover { color: var(--rose-soft); text-decoration: underline; text-underline-offset: 4px; }
 .footer-inner p { font-size: 0.78rem; }

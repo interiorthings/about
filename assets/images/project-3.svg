@@ -1,29 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Bedroom study in linen and blush tones">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-label="Social media profile header and curated nine-tile post grid">
   <defs>
-    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F2E8E1"/><stop offset="1" stop-color="#DFCFC4"/></linearGradient>
-    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#C8B09B"/><stop offset="1" stop-color="#AD937E"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F1DCE0"/><stop offset="1" stop-color="#F4F4EE"/></linearGradient>
   </defs>
-  <rect width="1000" height="750" fill="url(#w)"/>
-  <rect y="540" width="1000" height="210" fill="url(#f)"/>
-  <!-- Paneled headboard wall -->
-  <rect x="110" y="100" width="780" height="440" fill="#E7D8CD" opacity="0.6"/>
-  <line x1="370" y1="100" x2="370" y2="540" stroke="#D8C4B6" stroke-width="3"/>
-  <line x1="630" y1="100" x2="630" y2="540" stroke="#D8C4B6" stroke-width="3"/>
-  <!-- Sconces -->
-  <circle cx="220" cy="290" r="18" fill="#EFE4D7"/>
-  <circle cx="780" cy="290" r="18" fill="#EFE4D7"/>
-  <!-- Bed -->
-  <rect x="240" y="330" width="520" height="180" rx="18" fill="#C9A88B"/>
-  <rect x="215" y="440" width="570" height="190" rx="16" fill="#F8F3EC"/>
-  <rect x="215" y="560" width="570" height="70" rx="10" fill="#E8DCD0"/>
-  <rect x="275" y="395" width="200" height="85" rx="14" fill="#FFF9F2"/>
-  <rect x="525" y="395" width="200" height="85" rx="14" fill="#FFF9F2"/>
-  <rect x="375" y="575" width="250" height="55" rx="12" fill="#B58E70"/>
-  <!-- Nightstands -->
-  <rect x="90" y="495" width="110" height="120" rx="6" fill="#9A7654"/>
-  <rect x="800" y="495" width="110" height="120" rx="6" fill="#9A7654"/>
-  <path d="M125 495v-45h40v45" fill="#F0E6D8"/>
-  <line x1="90" y1="555" x2="200" y2="555" stroke="#7E5F44" stroke-width="3"/>
-  <line x1="800" y1="555" x2="910" y2="555" stroke="#7E5F44" stroke-width="3"/>
-  <ellipse cx="500" cy="690" rx="360" ry="45" fill="#DFCEBD" opacity="0.7"/>
+  <rect width="1000" height="750" fill="url(#bg)"/>
+  <rect x="90" y="60" width="820" height="630" rx="28" fill="#FFFDFA" stroke="#D8DCD0" stroke-width="3"/>
+  <!-- Profile header -->
+  <circle cx="190" cy="160" r="56" fill="#CB8692"/>
+  <circle cx="190" cy="142" r="22" fill="#F4F4EE"/>
+  <path d="M152 196q38-42 76 0" fill="#F4F4EE"/>
+  <rect x="275" y="120" width="180" height="18" rx="9" fill="#2E352C" opacity="0.8"/>
+  <rect x="275" y="152" width="120" height="12" rx="6" fill="#6B7366" opacity="0.45"/>
+  <rect x="275" y="178" width="150" height="11" rx="5" fill="#7B886B" opacity="0.6"/>
+  <rect x="680" y="128" width="180" height="46" rx="23" fill="#2E352C"/>
+  <rect x="715" y="146" width="110" height="10" rx="5" fill="#F4F4EE"/>
+  <!-- Stats row -->
+  <rect x="130" y="245" width="740" height="62" rx="14" fill="#F4F4EE"/>
+  <rect x="180" y="263" width="70" height="14" rx="7" fill="#2E352C" opacity="0.75"/>
+  <rect x="180" y="284" width="95" height="8" rx="4" fill="#6B7366" opacity="0.45"/>
+  <rect x="445" y="263" width="70" height="14" rx="7" fill="#CB8692"/>
+  <rect x="445" y="284" width="95" height="8" rx="4" fill="#6B7366" opacity="0.45"/>
+  <rect x="710" y="263" width="70" height="14" rx="7" fill="#7B886B"/>
+  <rect x="710" y="284" width="95" height="8" rx="4" fill="#6B7366" opacity="0.45"/>
+  <!-- 3x3 curated grid -->
+  <g>
+    <rect x="130" y="335" width="220" height="100" rx="10" fill="#F1DCE0"/>
+    <rect x="365" y="335" width="220" height="100" rx="10" fill="#BBCCAB"/>
+    <rect x="600" y="335" width="220" height="100" rx="10" fill="#CB8692"/>
+    <rect x="130" y="450" width="220" height="100" rx="10" fill="#E3EADC"/>
+    <rect x="365" y="450" width="220" height="100" rx="10" fill="#F1DCE0"/>
+    <rect x="600" y="450" width="220" height="100" rx="10" fill="#BBCCAB"/>
+    <rect x="130" y="565" width="220" height="100" rx="10" fill="#CB8692"/>
+    <rect x="365" y="565" width="220" height="100" rx="10" fill="#E3EADC"/>
+    <rect x="600" y="565" width="220" height="100" rx="10" fill="#F1DCE0"/>
+  </g>
+  <!-- Grid icons -->
+  <circle cx="240" cy="385" r="22" fill="#FFFDFA" opacity="0.85"/>
+  <path d="M230 386c0-7 9-10 13-4 4-6 13-3 13 4 0 9-13 16-13 16s-13-7-13-16z" fill="#CB8692"/>
+  <circle cx="475" cy="385" r="22" fill="#FFFDFA" opacity="0.85"/>
+  <path d="M468 374l18 11-18 11z" fill="#7B886B"/>
+  <circle cx="710" cy="385" r="22" fill="#FFFDFA" opacity="0.85"/>
+  <rect x="702" y="375" width="16" height="20" rx="3" fill="#2E352C"/>
+  <circle cx="240" cy="615" r="22" fill="#FFFDFA" opacity="0.85"/>
+  <path d="M232 616l6 6 12-14" fill="none" stroke="#7B886B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="710" cy="615" r="22" fill="#FFFDFA" opacity="0.85"/>
+  <path d="M710 603l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#CB8692"/>
 </svg>

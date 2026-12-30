@@ -1,6 +1,6 @@
-# Interior Things — Social Media Marketing Website
+# Social Things — Social Media Marketing Website
 
-Single-page static website for **Interior Things** (Pooja Kansara), a social media marketing studio offering strategy, content creation, reels, paid ads and community management. **Pure HTML and CSS** — no frameworks, no build tools, no dependencies, no JavaScript. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
+Single-page static website for **Social Things** by Pooja Kansara, a social media marketing studio offering strategy, content creation, reels, paid ads and community management. **Pure HTML and CSS** — no frameworks, no build tools, no dependencies, no JavaScript. Works on GitHub Pages, GitLab Pages, Netlify, Cloudflare Pages or any static host.
 
 A playful storefront-style layout inspired by Ella Creative Studio: grid-paper background, rounded service cards with washi-tape dots and offset pill buttons, a blush wave into client quotes and stats, a founder signature card, and a dark closing CTA.
 
@@ -10,7 +10,7 @@ A playful storefront-style layout inspired by Ella Creative Studio: grid-paper b
 .
 ├── index.html      # The entire single-page website
 ├── styles.css      # All styling and :root brand variables
-├── assets/         # logo.png, favicon.svg and placeholder SVG images
+├── assets/         # favicon.svg and social-media themed SVG illustrations
 ├── .nojekyll       # Tells GitHub Pages to serve every file as-is
 └── README.md
 ```
@@ -21,21 +21,21 @@ This repository is already set up as a single site: `index.html` is at the root.
 
 1. Go to **Settings → Pages → Build and deployment → Source**.
 2. Choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-3. Your site will be live at `https://interiorthings.github.io/about/` within a minute or two.
+3. Your site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
 
-To use a custom domain (e.g. `www.interiorthings.com`), add a `CNAME` file containing just the domain name and configure DNS as described in GitHub's [custom domain docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+To use a custom domain (e.g. `www.socialthings.com`), add a `CNAME` file containing just the domain name and configure DNS as described in GitHub's [custom domain docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
 
 To preview locally, run `python -m http.server 8000` in this folder and visit `http://localhost:8000/`.
 
 ## Customise
 
-Every editable piece of text is marked `<!-- EDIT: ... -->` in `index.html`. Colours live in the `:root` block at the top of `styles.css`, and placeholder illustrations live in `assets/images/`.
+Every editable piece of text is marked `<!-- EDIT: ... -->` in `index.html`. Colours live in the `:root` block at the top of `styles.css`, and illustrations live in `assets/images/`. The **Social Things** wordmark is rendered as styled text via `.brand-wordmark` in `styles.css` — change it in both `<header>` and `<footer>` of `index.html`.
 
 ### Brand reference
 
 | Element | Value |
 | --- | --- |
-| Logo | `assets/images/logo.png` (transparent wordmark) |
+| Wordmark | Text-based `.brand-wordmark` in Sofia Sans (`Social` in dusty rose, `Things` in ink) |
 | Cream | `#F4F4EE` (paper), `#FBFAF7` (grid-paper surface) |
 | Dusty rose | `#CB8692` (accent), `#A45C6B` (deep rose for text & buttons), `#F1DCE0` / `#F7EAED` (soft fill) |
 | Sage | `#7B886B`, `#BBCCAB` (light) |
@@ -44,8 +44,8 @@ Every editable piece of text is marked `<!-- EDIT: ... -->` in `index.html`. Col
 
 ### Replace the placeholder images
 
-The `assets/images/*.svg` files are illustrated placeholders so the site looks complete out of the box. To use real photos: put them in `assets/images/`, then update the `src` (and `alt` text for accessibility) in `index.html`. Use `.jpg` or `.webp` for fast loading and keep similar aspect ratios to the placeholders.
+The `assets/images/*.svg` files are illustrated social-media placeholders (feed cards, reels, profile grid, analytics, content calendar, growth chart, studio flat lay and founder portrait) so the site looks complete out of the box. To use real photos or screenshots: put them in `assets/images/`, then update the `src` (and `alt` text for accessibility) in `index.html`. Use `.jpg` or `.webp` for fast loading and keep similar aspect ratios to the placeholders.
 
 ### Contact details
 
-All booking and enquiry links use direct `mailto:`, `tel:` and social links. Replace the sample email (`hello@interiorthings.example`), phone number (`+91 2345 678 901`) and Instagram/Pinterest URLs in `index.html`.
+All booking and enquiry links use direct `mailto:`, `tel:` and social links. Replace the sample email (`hello@socialthings.example`), phone number (`+91 2345 678 901`) and Instagram/Pinterest URLs in `index.html`.
