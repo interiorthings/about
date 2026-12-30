@@ -4,7 +4,7 @@ Eighteen ready-to-deploy single-page static websites for Interior Things (Pooja 
 
 ## Choose a template
 
-All templates share the Interior Things brand: the `assets/images/logo.png` wordmark, the cream / dusty rose / sage palette, and **Fraunces** (headings) + **DM Sans** (body). Each layout keeps its own structure so you can pick the feel that fits best.
+All templates share the Interior Things brand: the `assets/images/logo.png` wordmark, the cream / dusty rose / sage palette, and **Sofia Sans** (headings) + **Montserrat** (body). Each layout keeps its own structure so you can pick the feel that fits best.
 
 | Folder | Layout | Best for |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ Every editable piece of text is marked `<!-- EDIT: ... -->` in that folder's `in
 | Dusty rose | `#CB8692` (accent), `#A45C6B` / `#7C4B57` (deep rose for text & buttons), `#F1DCE0` (soft fill) |
 | Sage | `#7B886B`, `#59664C` (deep), `#BBCCAB` (light), `#E3EADC` (soft) |
 | Ink | `#2E352C` (dark sage-charcoal), `#6B7366` (muted), `#D8DCD0` (line) |
-| Fonts | Fraunces (headings), DM Sans (body) — loaded from Google Fonts |
+| Fonts | Sofia Sans (headings), Montserrat (body) — loaded from Google Fonts |
 
 ### Replace the placeholder images
 

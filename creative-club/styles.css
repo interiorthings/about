@@ -17,8 +17,8 @@
   --ink-soft: #545c50;
   --muted: #6b7366;
   --line: #d8dcd0;
-  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
 }
 

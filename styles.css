@@ -15,8 +15,8 @@
   --line: #d8dcd0;
   --white: #fffefa;
 
-  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   --container: 1200px;
   --gutter: clamp(1.25rem, 4vw, 3rem);
@@ -33,7 +33,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.7;
@@ -62,12 +62,12 @@ ol { list-style: none; padding: 0; }
 }
 
 h1, h2 {
-  font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 500;
+  font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-weight: 500;
   line-height: 1.08; letter-spacing: -0.01em;
 }
 h1 { font-size: clamp(2.9rem, 5.8vw, 5.3rem); }
 h2 { font-size: clamp(2.1rem, 3.8vw, 3.4rem); }
-h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 600; font-size: 1.55rem; line-height: 1.25; }
+h3 { font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-weight: 600; font-size: 1.55rem; line-height: 1.25; }
 
 .section { padding-block: var(--section-space); }
 .section-head { max-width: 680px; margin-bottom: clamp(2.25rem, 5vw, 3.75rem); }
@@ -101,7 +101,7 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .brand-mark {
   display: grid; place-items: center; width: 2.5rem; height: 2.5rem;
   border: 1px solid var(--accent); border-radius: 50%;
-  font-family: "Fraunces", Georgia, "Times New Roman", serif; font-size: 1.4rem; color: var(--accent);
+  font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-size: 1.4rem; color: var(--accent);
 }
 .brand-text { font-size: 0.9rem; font-weight: 600; letter-spacing: 0.24em; }
 .brand-text small { display: block; font-size: 0.55rem; font-weight: 400; letter-spacing: 0.32em; color: var(--muted); margin-top: 0.1rem; }
@@ -137,7 +137,7 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
   box-shadow: 0 18px 45px rgba(46, 53, 44, 0.08);
   display: flex; align-items: center; gap: 1rem;
 }
-.badge-number { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-size: 2.5rem; line-height: 1; color: var(--accent); }
+.badge-number { font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-size: 2.5rem; line-height: 1; color: var(--accent); }
 .badge-label { font-size: 0.68rem; line-height: 1.45; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
 
 /* ---------- About ---------- */
@@ -149,17 +149,17 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .split-copy > p:not(.eyebrow) { color: var(--ink-soft); }
 .signature {
   margin-top: 2rem; padding-left: 1.25rem; border-left: 2px solid var(--accent);
-  font-family: "Fraunces", Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.45rem; line-height: 1.4;
+  font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-style: italic; font-size: 1.45rem; line-height: 1.4;
 }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.75rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-.stats span { display: block; font-family: "Fraunces", Georgia, "Times New Roman", serif; font-size: 2.1rem; line-height: 1.1; color: var(--accent-dark); }
+.stats span { display: block; font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-size: 2.1rem; line-height: 1.1; color: var(--accent-dark); }
 .stats small { display: block; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-top: 0.35rem; }
 
 /* ---------- Services ---------- */
 .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .service-card { background: var(--paper); padding: clamp(1.5rem, 2.5vw, 2.25rem); transition: background 0.3s ease; }
 .service-card:hover { background: var(--white); }
-.service-num { display: block; font-family: "Fraunces", Georgia, "Times New Roman", serif; font-size: 1rem; color: var(--accent); margin-bottom: 2.5rem; }
+.service-num { display: block; font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-size: 1rem; color: var(--accent); margin-bottom: 2.5rem; }
 .service-card h3 { margin-bottom: 0.85rem; }
 .service-card p { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.65; }
 
@@ -199,7 +199,7 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 .process { background: var(--paper-alt); }
 .process-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1.5rem, 3vw, 2.5rem); }
 .step-num {
-  display: block; font-family: "Fraunces", Georgia, "Times New Roman", serif; font-size: 2.5rem; line-height: 1;
+  display: block; font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-size: 2.5rem; line-height: 1;
   color: var(--accent); padding-bottom: 1.1rem; margin-bottom: 1.4rem;
   border-bottom: 1px solid var(--line);
 }
@@ -209,7 +209,7 @@ h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 60
 /* ---------- Testimonials ---------- */
 .quote-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); }
 .quote { border-top: 1px solid var(--accent); padding-top: 2rem; }
-.quote p { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.45; font-style: italic; }
+.quote p { font-family: "Sofia Sans", "Avenir Next", "Segoe UI", sans-serif; font-size: clamp(1.35rem, 2.2vw, 1.8rem); line-height: 1.45; font-style: italic; }
 .quote footer { display: flex; flex-direction: column; margin-top: 1.5rem; font-size: 0.78rem; letter-spacing: 0.06em; }
 .quote footer span { color: var(--muted); margin-top: 0.15rem; }
 
