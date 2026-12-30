@@ -153,7 +153,6 @@ ul { padding: 0; list-style: none; }
 .card:hover { transform: translateY(-5px); box-shadow: 0 26px 54px -30px rgba(46, 53, 44, 0.45); }
 .card.feat { flex-direction: row; align-items: stretch; }
 .card.feat .card-media { width: 46%; flex: none; aspect-ratio: auto; }
-.card.feat.text-only { flex-direction: column; }
 .card.soft { background: var(--sage-soft); border-color: transparent; }
 
 .card-media {
@@ -263,21 +262,12 @@ ul { padding: 0; list-style: none; }
   width: 62px; height: 20px; background: rgba(203, 134, 146, 0.55);
 }
 
-/* Bundle & dark client card */
+/* Bundle card */
 .bundle { background: var(--blush); border-color: transparent; }
 .bundle .card-body { justify-content: center; }
 .bundle .tag { background: var(--sage-light); color: var(--sage-deep); }
 .bundle .handnote { color: var(--sage-deep); }
 .bundle .fan-tag { background: var(--sage); color: var(--white); }
-.dark-card { background: var(--ink); border-color: transparent; color: var(--white); }
-.dark-card::before { opacity: 0.8; }
-.dark-card .tag { color: var(--rose-soft); background: rgba(255, 255, 255, 0.1); }
-.dark-card .card-desc { color: rgba(244, 244, 238, 0.72); }
-.dark-card .card-desc strong { color: var(--white); }
-.dark-card .btn { background: var(--rose); color: var(--ink); box-shadow: 0 4px 0 rgba(255, 255, 255, 0.35); }
-.dark-card:hover .btn { background: var(--white); box-shadow: 0 2px 0 rgba(255, 255, 255, 0.35); }
-.icon-media { min-height: 150px; }
-.key-icon { font-size: clamp(2.75rem, 6vw, 4rem); line-height: 1; }
 
 /* Section waves */
 .wave {
